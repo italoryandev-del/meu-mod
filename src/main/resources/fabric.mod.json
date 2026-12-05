@@ -1,38 +1,24 @@
 {
-	"schemaVersion": 1,
-	"id": "regralivro",
-	"version": "${version}",
-	"name": "RegraLivro",
-	"description": "This is an example description! Tell everyone what your mod is about!",
-	"authors": [
-		"Me!"
-	],
-	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
-	},
-	"license": "CC0-1.0",
-	"icon": "assets/regralivro/icon.png",
-	"environment": "*",
-	"entrypoints": {
-		"main": [
-			"com.regralivro.RegraLivro"
-		],
-		"client": [
-			"com.regralivro.client.RegraLivroClient"
-		]
-	},
-	"mixins": [
-		"regralivro.mixins.json",
-		{
-			"config": "regralivro.client.mixins.json",
-			"environment": "client"
-		}
-	],
-	"depends": {
-		"fabricloader": ">=0.20.1",
-		"minecraft": "~1.21.11",
-		"java": ">=21",
-		"fabric-api": "*"
-	}
+  "schemaVersion": 1,
+  "id": "regralivro",
+  "version": "${version}",
+  "name": "Livro de Regras IA",
+  "description": "Tudo o que for escrito no livro é interpretado por IA e executado no jogo.",
+  "authors": ["Voce"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.regralivro.RegraLivroMod"
+    ],
+    "client": [
+      "com.regralivro.client.RegraLivroClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.5",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
 }
