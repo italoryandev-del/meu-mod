@@ -1,8 +1,8 @@
 {
 	"schemaVersion": 1,
-	"id": "modid",
+	"id": "regralivro",
 	"version": "${version}",
-	"name": "Example Mod",
+	"name": "RegraLivro",
 	"description": "This is an example description! Tell everyone what your mod is about!",
 	"authors": [
 		"Me!"
@@ -12,27 +12,27 @@
 		"sources": "https://github.com/FabricMC/fabric-example-mod"
 	},
 	"license": "CC0-1.0",
-	"icon": "assets/modid/icon.png",
+	"icon": "assets/regralivro/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"com.example.ExampleMod"
+			"com.regralivro.RegraLivro"
 		],
 		"client": [
-			"com.example.client.ExampleModClient"
+			"com.regralivro.client.RegraLivroClient"
 		]
 	},
 	"mixins": [
-		"modid.mixins.json",
+		"regralivro.mixins.json",
 		{
-			"config": "modid.client.mixins.json",
+			"config": "regralivro.client.mixins.json",
 			"environment": "client"
 		}
 	],
 	"depends": {
 		"fabricloader": ">=0.20.1",
-		"minecraft": "~26.3",
-		"java": ">=25",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
 		"fabric-api": "*"
 	}
 }
